@@ -14,7 +14,7 @@
 //   ageing out after 7 days. A new PB for a lifter overrides their older one.
 
 const CHANGES = {
-  "generated": "2026-11-28T13:46:10.677Z",
+  "generated": "2026-11-29T13:53:02.475Z",
   "baselineDate": "2026-11-25T15:09:11.576Z",
   "prevRankActive": {
     "wyliesung": 1,
@@ -238,29 +238,6 @@ const CHANGES = {
   "arrivals": [],
   "departures": [],
   "pbEvents": [
-    {
-      "slug": "adeomisakin",
-      "name": "Ade Omisakin",
-      "improved": {
-        "bench": {
-          "from": 205,
-          "to": 210
-        },
-        "deadlift": {
-          "from": 365,
-          "to": 383.5
-        },
-        "total": {
-          "from": 882.5,
-          "to": 903.5
-        }
-      },
-      "dots": {
-        "from": 597.8,
-        "to": 611.1
-      },
-      "date": "2026-11-22T12:56:11.218Z"
-    },
     {
       "slug": "stevewhittles",
       "name": "Steve Whittles",
