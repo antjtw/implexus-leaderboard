@@ -14,7 +14,7 @@
 //   ageing out after 7 days. A new PB for a lifter overrides their older one.
 
 const CHANGES = {
-  "generated": "2026-12-04T14:27:35.260Z",
+  "generated": "2026-12-05T13:55:31.102Z",
   "baselineDate": "2026-12-03T06:28:15.242Z",
   "prevRankActive": {
     "wyliesung": 1,
@@ -237,29 +237,5 @@ const CHANGES = {
   ],
   "arrivals": [],
   "departures": [],
-  "pbEvents": [
-    {
-      "slug": "jodiebarnsley",
-      "name": "Jodie Barnsley",
-      "improved": {
-        "squat": {
-          "from": 117.5,
-          "to": 125
-        },
-        "bench": {
-          "from": 70,
-          "to": 72.5
-        },
-        "total": {
-          "from": 307.5,
-          "to": 315
-        }
-      },
-      "dots": {
-        "from": 295.36,
-        "to": 309.9
-      },
-      "date": "2026-11-28T13:46:10.677Z"
-    }
-  ]
+  "pbEvents": []
 };
