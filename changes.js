@@ -14,7 +14,7 @@
 //   ageing out after 7 days. A new PB for a lifter overrides their older one.
 
 const CHANGES = {
-  "generated": "2026-12-28T13:47:34.778Z",
+  "generated": "2026-12-29T13:12:44.688Z",
   "baselineDate": "2026-12-25T11:52:26.749Z",
   "prevRankActive": {
     "wyliesung": 1,
